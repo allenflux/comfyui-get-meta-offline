@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-get-meta-offline"
+description = "Offline-ready, memory-guarded repackaging of comfyui-get-meta with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.2"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-get-meta-offline"
+Upstream = "https://github.com/shinich39/comfyui-get-meta"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "comfyui-get-meta (Offline)"
+Icon = ""
