@@ -1,4 +1,4 @@
-# comfyui-get-meta · 接线图册
+# Get Meta · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -19,15 +19,7 @@
 
 工作流标识 `GetBooleanFromImage`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Get Boolean from Image"]
-    A["image · IMAGE<br/>query · STRING<br/>boolean · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Boolean from Image · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -42,15 +34,7 @@ flowchart LR
 
 工作流标识 `GetComboFromImage`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Get Combo from Image"]
-    A["image · IMAGE<br/>query · STRING<br/>combo · STRING"] -->|必填| N
-    N -->|输出| Z["COMBO · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Combo from Image · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `GetFloatFromImage`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Get Float from Image"]
-    A["image · IMAGE<br/>query · STRING<br/>float · FLOAT"] -->|必填| N
-    N -->|输出| Z["FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Float from Image · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -88,15 +64,7 @@ flowchart LR
 
 工作流标识 `GetIntFromImage`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Get Int from Image"]
-    A["image · IMAGE<br/>query · STRING<br/>int · INT"] -->|必填| N
-    N -->|输出| Z["INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Int from Image · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -111,15 +79,7 @@ flowchart LR
 
 工作流标识 `GetPromptFromImage`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Get Prompt from Image"]
-    A["image · IMAGE<br/>prompt · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Prompt from Image · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,15 +93,7 @@ flowchart LR
 
 工作流标识 `GetStringFromImage`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Get String from Image"]
-    A["image · IMAGE<br/>query · STRING<br/>string · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get String from Image · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -156,15 +108,7 @@ flowchart LR
 
 工作流标识 `GetValuesFromImage`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Get Values from Image"]
-    A["image · IMAGE<br/>nodes · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Values from Image · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -178,15 +122,7 @@ flowchart LR
 
 工作流标识 `GetWorkflowFromImage`　·　菜单 `image`
 
-```mermaid
-flowchart LR
-    N["Get Workflow from Image"]
-    A["image · IMAGE<br/>workflow · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Workflow from Image · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
