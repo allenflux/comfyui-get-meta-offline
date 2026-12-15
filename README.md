@@ -1,51 +1,72 @@
-<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="Get Meta · 从生成图中读取并复用采样参数"></h1>
+# Get Meta
 
-<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/037-metadata-default.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
+简体中文 · [English](README.en.md)
 
-从图片中读取随图保存的生成提示和工作流数据。可将选定字段按整数、浮点数、布尔值或字符串取出，直接接回需要复用这些参数的节点。
+## 简介
 
-## 使用示例
+从图片中读取随图保存的生成提示和工作流数据。
 
-![载入带参数的图片 → 定位原工作流字段 → 按整数读取种子 → 复用到新采样器](docs-cn/art/workflow.svg)
+**主要功能**
+
+- 从图片中提取提示词与工作流数据
+- 按字段查询整数、浮点数、文本或布尔值
+- 支持单独读取下拉选项与多项参数
+
+<a name="catalog"></a>
+
+[查看全部 8 个节点及接线图](docs-cn/nodes.md)
+
+## 示例
+
+<details>
+<summary>从图片中读取并复用种子</summary>
+
+从带工作流信息的图片中找到原采样器的种子字段，按整数读出后直接接入新采样器。也能按字段类型提取浮点数、文本或布尔值。
+
+相关节点　[Get Workflow from Image](docs-cn/ports-01.md#node-8) · [Get Int from Image](docs-cn/ports-01.md#node-4)
+
+![从图片中读取并复用种子](docs-cn/art/workflow.svg)
+
+![Get Workflow from Image 接线图](docs-cn/art/node-008.svg)
+
+</details>
+
+<details>
+<summary>缺失字段的默认值</summary>
+
+在纯色图中查询 `synthetic` 字段，缺失时采用布尔默认值 `True`。
+
+示例节点　[Get Boolean from Image](docs-cn/ports-01.md#node-1)
+
+![缺失字段的默认值](docs-cn/art/node-001.svg)
+
+</details>
+
+## ComfyUI 工作流
+
+[缺失字段的默认值 · API JSON](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/037-metadata-default.json)
+
+预览文本应包含 `True`。
 
 <a name="install"></a>
 
-## 安装与定位
+## 安装
 
-接口参考版本 **1.0.6**　·　**8** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
-
-配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+先安装 [ComfyUI](https://github.com/Comfy-Org/ComfyUI) 和 `comfy-cli`，将 CLI 指向提供此版本的 Registry。
 
 ```bash
 comfy node install comfyui-get-meta-offline@1.0.6 --mode local --no-deps --exit-on-fail
 ```
 
-重启 ComfyUI 后，在画布上双击并搜索 **Get Boolean from Image**。导入 API 工作流时，用下表中的 `class_type` 核对节点标识。
+`--no-deps` 会跳过依赖安装，运行时使用镜像和包中已有的依赖。重启 ComfyUI 后，双击画布搜索 `Get Int from Image`。
 
-<a name="catalog"></a>
+参考环境为 Linux x86_64、Python 3.12 和 ComfyUI 0.48.1。
 
-## 节点索引
+---
 
-点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
-
-| 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
-|:---|:---|---:|:---|
-| [Get Boolean from Image](docs-cn/ports-01.md#node-1) | `GetBooleanFromImage` | 3 / 0 | `BOOLEAN` |
-| [Get Combo from Image](docs-cn/ports-01.md#node-2) | `GetComboFromImage` | 3 / 0 | `*` |
-| [Get Float from Image](docs-cn/ports-01.md#node-3) | `GetFloatFromImage` | 3 / 0 | `FLOAT` |
-| [Get Int from Image](docs-cn/ports-01.md#node-4) | `GetIntFromImage` | 3 / 0 | `INT` |
-| [Get Prompt from Image](docs-cn/ports-01.md#node-5) | `GetPromptFromImage` | 2 / 0 | `STRING` |
-| [Get String from Image](docs-cn/ports-01.md#node-6) | `GetStringFromImage` | 3 / 0 | `STRING` |
-| [Get Values from Image](docs-cn/ports-01.md#node-7) | `GetValuesFromImage` | 2 / 0 | `STRING` |
-| [Get Workflow from Image](docs-cn/ports-01.md#node-8) | `GetWorkflowFromImage` | 2 / 0 | `STRING` |
-
-## 参考资料
-
-[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
+[打包说明](PACKAGING.md) · [许可协议](LICENSE)
 
 <a name="original"></a>
-
-## 原版说明
 
 <details>
 <summary>展开查看原有文档、来源与版本说明</summary>
